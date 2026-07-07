@@ -1,0 +1,71 @@
+{
+  "status": "ok",
+  "totalResults": 6584,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "SciTechDaily"
+      },
+      "author": null,
+      "title": "Harvard Study Finds Eating an Orange a Day Could Cut Depression Risk by 20% - SciTechDaily",
+      "description": "Could a simple orange a day help prevent depression? A groundbreaking study suggests it might. Researchers found that people who regularly ate citrus had a significantly lower risk of developing depression, likely due to its effects on gut bacteria. One bacte…",
+      "url": "https://scitechdaily.com/harvard-study-finds-eating-an-orange-a-day-could-cut-depression-risk-by-20/",
+      "urlToImage": "https://scitechdaily.com/images/Oranges-on-Wood-Board.jpg",
+      "publishedAt": "2025-02-25T09:21:02Z",
+      "content": "A daily orange might do more than boost immunity — it could also help prevent depression. Scientists discovered that citrus uniquely supports gut bacteria linked to serotonin and dopamine production,… [+6272 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tipranks.com"
+      },
+      "author": "Shalu Saraf",
+      "title": "Nvidia (NVDA) Is About to Report Q4 Earnings Tomorrow. Here Is What to Expect - TipRanks",
+      "description": "AI giant Nvidia ($NVDA) is set to release its Q4 FY25 results on February 26. NVDA stock has gained about 65% over the past year, primarily due to the booming\n\u003C...",
+      "url": "https://www.tipranks.com/news/nvidia-nvda-is-about-to-report-q4-earnings-tomorrow-here-is-what-to-expect",
+      "urlToImage": "https://blog.tipranks.com/wp-content/uploads/2025/02/shutterstock_2563245713-750x406.jpg",
+      "publishedAt": "2025-02-25T09:05:37Z",
+      "content": "AI giant Nvidia (NVDA) is set to release its Q4 FY25 results on February 26. NVDA stock has gained about 65% over the past year, primarily due to the booming demand for its advanced AI graphics proce… [+2572 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "POLITICO.eu"
+      },
+      "author": "Zoya Sheftalovich",
+      "title": "Putin offers to sell minerals to Trump, including from Russian-occupied Ukraine - POLITICO Europe",
+      "description": "The proposal comes as Kyiv and Washington negotiate a deal on critical minerals in Ukraine.",
+      "url": "https://www.politico.eu/article/vladimir-putin-offer-sell-minerals-donald-trump-russia-occupied-ukraine/",
+      "urlToImage": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2025/02/25/GettyImages-2190051442-scaled.jpg",
+      "publishedAt": "2025-02-25T08:18:00Z",
+      "content": "Speaking in a televised interview after convening a meeting on development of the rare earth metals industry on Monday, Putin said Ukraines potential critical minerals deal with the U.S. does not con… [+1529 chars]"
+    },
+    {
+      "source": {
+        "id": "cnn",
+        "name": "CNN"
+      },
+      "author": "Joseph Ataman",
+      "title": "Retired surgeon admits ‘despicable acts’ in France’ largest child abuse trial - CNN",
+      "description": "The numbers involved in France’s largest child abuse trial are staggering: 299 alleged victims, sexually abused in 10 hospitals and clinics over 25 years – all by one doctor, prosecutors say.",
+      "url": "https://www.cnn.com/2025/02/24/europe/france-scouarnec-child-abuse-trial-intl/index.html",
+      "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2201151275.jpg?c=16x9&q=w_800,c_fill",
+      "publishedAt": "2025-02-25T07:10:04Z",
+      "content": "Editors Note: This article contains distressing details from the outset.\r\nThe numbers involved in Frances largest child abuse trial are staggering: 299 alleged victims, sexually abused in 10 hospital… [+7712 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "HYPEBEAST"
+      },
+      "author": "Adelle Ki",
+      "title": "Leaked iPhone 17 CAD Renders Reveal Bold Design Shift - HYPEBEAST",
+      "description": "With rumors circulating about the release of an iPhone 17 Air.",
+      "url": "https://hypebeast.com/2025/2/apple-iphone-17-leaked-cad-renders-release-info",
+      "urlToImage": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2025%2F02%2F24%2Fapple-iphone-17-leaked-cad-renders-release-info-tw.jpg?w=1080&cbr=1&q=90&fit=max",
+      "publishedAt": "2025-02-25T06:11:05Z",
+      "content": "Apple is still months away from launching the iPhone 17 series, but early leaks suggest a major design shift — one that closely mirrors Googles Pixel lineup. Leaker Majin Bu recently shared CAD rende… [+1286 chars]"
+    }
+  ]
+}
